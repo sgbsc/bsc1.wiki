@@ -17,5 +17,5 @@ Added JPA, and a dev (h2) and test (MySQL) database. I need to research how to b
 
 ## Angular
 
-To do. Follwing a Safari Learning Path on it.
+To do. Following a Safari Learning Path on it.
 
