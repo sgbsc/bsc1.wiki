@@ -13,5 +13,9 @@ I don't plan to use Thymeleaf, as I want to separate out the front-end entirely,
 
 ## JPAandSpringProfiles
 
-I plan to use JPA, and to have a dev (h2) and test (MySQL) database. I'm also going to research how to build my app in maven to exclude the database starters from the jar that are not applicable.
+Added JPA, and a dev (h2) and test (MySQL) database. I need to research how to build my app in maven to exclude the database starters from the jar that are not applicable.
+
+## Angular
+
+To do. Follwing a Safari Learning Path on it.
 
